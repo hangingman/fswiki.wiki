@@ -1,5 +1,5 @@
-* locallib
+* [locallib](http://webtech-walker.com/archive/2010/04/22173415.html)
 
 ```
-$ curl -sL $CPANM_URL | perl - --local-lib local App::cpanminus local::lib
+$ bin/cpanm -l local App::cpanminus local::lib
 ```
