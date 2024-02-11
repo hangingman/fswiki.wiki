@@ -11,4 +11,16 @@ $ make
 $ make run
 ```
 
-これで `http://localhost:8000` でアクセスできる\
+これで `http://localhost:8000` でアクセスできる
+
+### deno-project-templateの特色
+
+* [なぜDenoか?](https://github.com/MichaelCurrin/deno-project-template/blob/main/docs/template-notes/why-deno.md)
+
+
+
+
+
+
+
+
